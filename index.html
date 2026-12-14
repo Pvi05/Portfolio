@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Paul Vilars</title>
+    <meta name="author" content="Paul Vilars">
+    <meta name="description" content="Paul Vilars — Student at CentraleSupélec, Université Paris-Saclay, research intern at Mila - Québec AI Institute and Concordia University, on computer vision, representation learning and interpretability.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Paul Vilars">
+    <meta property="og:description" content="Student at CentraleSupélec, Université Paris-Saclay, research intern at Mila - Québec AI Institute and Concordia University, on computer vision, representation learning and interpretability.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pvi05.github.io/Portfolio/">
+    <meta property="og:image" content="https://pvi05.github.io/Portfolio/images/PaulVilars.jpg">
+    <link rel="icon" href="images/favicon/favicon.ico" sizes="any">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Paul Vilars</h1>
+          <p>
+          I'm a student from <a href="https://www.centralesupelec.fr/">CentraleSupélec</a>, the selective school of engineering of Université Paris-Saclay. Currently I'm am working as a Research Intern in Montréal, at <a href="https://mila.quebec/en/">Mila - Québec AI Institute</a> and <a href="https://www.concordia.ca/">Concordia University</a>, under the supervision of <a href="https://mila.quebec/en/directory/mahdi-hosseini">Mahdi S. Hosseini</a>.<br>
+
+          During this internship, I have worked with representation learning and interpretability methods, in particular Sparse Auto-Encoders, applied in the context of computer vision and computationnal pathology.<br>
+
+          Before this, I worked on various research projects co-supervised by professors from CentraleSupélec and external institutes or start-ups, such as <a href="https://letxbe.ai/en">LetxbeIA</a> or <a href="https://letxbe.ai/en">LetxbeIA</a>, or <a href="https://www.aphp.fr/">AP-HP</a> (Paris hospital network) and <a href="https://www.inserm.fr/en/home/">Inserm</a>.
+          </p>
+          <h3>Research Interests</h3>
+          <p>
+          My research interests span computer vision, representation learning and interpretability. I previously applied those  to document understanding and medical, but I'm open to other areas such as robotics, biology or working in a general context.
+        </p>
+          <p class="bio-links">
+            <a href="mailto:vilars.paul@gmail.com">Email</a> &nbsp;/&nbsp;
+            <a href="data/research_cv.pdf">CV</a> &nbsp;/&nbsp;
+            <a href="https://github.com/Pvi05">GitHub</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <a href="images/paul_vilars.jpg"><img src="images/paul_vilars.jpg" alt="Paul Vilars" width="405" height="405"></a>
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Publications</h2>
+      </section>
+
+      <section class="papers">
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <img src="images/BioScore.png" alt="A gene informed benchmark for BioScoring of pathology foundation models" width="160" height="160" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="https://arxiv.org/abs/2611.34930/" class="papertitle">A gene informed benchmark for BioScoring of pathology foundation models</a>
+          <div class="paper-authors"> <strong>Paul Vilars</strong>, <a href="https://www.iric.ca/en/research/principal-investigators/vincent-q-trinh">Vincent Quoc-Huy Trinh</a>, <a href="https://mariavak.github.io/">Maria Vakalopoulou</a>, <a href="https://www3.cs.stonybrook.edu/~samaras/">Dimitris Samaras</a>, <a href="https://stergioc.github.io/">Stergios Christodoulidis</a>, <a href="https://mila.quebec/en/directory/mahdi-hosseini">Mahdi S. Hosseini</a></div>
+          <div class="paper-venue"><em>Submitted CVPR</em>, 2027</div>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2611.34930/">arXiv</a></div>
+          <p class="paper-desc">Pathology foundation models are usually compared by performance on downstream tasks such as classification and retrieval which provides no insight into the biology it actually encodes. We introduce BioScore, a new benchmark that evaluates a model on whether cell identities emerge in them without supervision, using spatial transcriptomics as the reference.</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Research Projects</h2>
+      </section>
+
+      <section class="papers">
+      <article class="paper">
+      <div class="paper-media">
+          <div class="one">
+            <img src="images/LetXbeAI_logo.png" alt="VLM compression for document understanding" width="160" height="160" loading="lazy">
+          </div>
+      </div>
+      <div class="paper-info">
+        <span class="papertitle">VLM compression for document understanding</span>
+        <div class="paper-authors"> supervised by Dr. <a href="https://polijp.github.io/">Jean-Philippe Poli</a> and Dr. <a href="https://www.linkedin.com/in/fabio-coppini/">Fabio Coppini</a></div>
+        <!-- <div class="paper-venue"><em>LetxBeIA &amp; CentraleSupélec</em>, 2026</div> -->
+        <!-- <div class="paper-links"><a href="https://arxiv.org/abs/2611.34930/">arXiv</a></div> -->
+        <p class="paper-desc">In partnership with LetxbeIA, a french deeptech specialised in document treatment with computer vision, in a team of five people. The research goal was to move from a 7B VLM down to 1B for a very specific information localization task on documents, for easier large-scale deployment. We explored two parallel approaches: compressing the original model via distillation, and fine-tuning external lightweight models (GLM-OCR, Qwen, &hellip;) for this specific task. Quantization was applied on top of both methods to further reduce model size. I participated in the distillation trial, which did not live up to expectations: the student model suffered heavy performance limitations from the distillation process. GLM-OCR, a new state-of-the-art VLM with strong document understanding capabilities with lightweight structure (&lt;1B), showed the strongest results after fine-tuning, matching the original 7B model&rsquo;s performance at under 900M parameters, and was adopted by LetxBeIA. I also designed the unified benchmark that made competing approaches comparable, choosing ANLS and spatial precision, recall and F1, and an appropriate protocol to evaluate models on an equal footing. <br> Due to intellectual property, no code can be provided. </p>
+        </div>
+      </article>
+
+      <article class="paper">
+      <div class="paper-media">
+          <div class="one">
+            <img src="images/aphp_logo.jpg" alt="Prediction of post-natal outcome for foetuses affected by congenital diaphragmatic hernia" width="160" height="160" loading="lazy">
+          </div>
+      </div>
+      <div class="paper-info">
+        <span class="papertitle">Prediction of post-natal outcome for foetuses affected by congenital diaphragmatic hernia</span>
+        <div class="paper-authors"> supervised by Dr. <a href="https://wassilaouerdane.github.io/">Wassila Ouerdane</a> and Dr. <a href="https://www.linkedin.com/in/edouard-leyne-52413a150/">Edouard Leyne</a> M.D.</div>
+        <div class="paper-venue"><em>Article in preparation for Journal submission</em></div>
+        <div class="paper-links"><a href="https://github.com/EloZiko/CDH-oxygen-d28-prediction">GitHub</a></div>
+        <p class="paper-desc">Congenital Diaphragmatic Hernia is a rare disease affecting about 1 in 3,000 foetuses, characterized by a hole in the diaphragm that allows the stomach, liver and other organs to move into the thorax and compress the heart and lungs. Specialists use ultrasound / MRI measurements as criteria (like observed/expected lung-to-head ratio) to assess the foetus condition. They are usually confident about survival rates, but are less able to predict whether the foetus will require long-term respiratory support. The research goal was to predict postpartum respiratory outcomes in newborns affected by Congenital Diaphragmatic Hernia, from the lab&rsquo;s limited, imbalanced clinical dataset. In relation to APHP medical personnel, we cleaned the data and evaluated a wide range of tabular ML methods and preprocessing strategies routinely used by practitioners when performing prediction on medical data. The panel ranged from logistic regression, random forest and other ensemble methods up to pre-trained neural networks such as TabPFN. Scoring on the internal dataset used Nested Cross-Validation to avoid biais on held-out validation, and we experimented with Recursive Feature Elimination, Imputer methods, scaling methods, and more. External data from Louvain&rsquo;s hospital was also used for external validation of our model, for added robustness. I was responsible for the final implementation, which was proposed to practicians, and is co-first authoring a research article on this work. CatBoost showed the strongest capabilities across models, achieving 0.83 external AUC over 0.61 for the currently used clinical criterion.</p>
+        </div>
+      </article>
+
+      <article class="paper">
+      <div class="paper-media">
+          <div class="one">
+            <img src="images/hex.png" alt="Building a computer player for the game of Hex" width="160" height="160" loading="lazy">
+          </div>
+      </div>
+      <div class="paper-info">
+        <span class="papertitle">Building a computer player for the game of Hex</span>
+        <!-- <div class="paper-authors"> Self-directed year-long project, Lycée Aux Lazaristes</div> -->
+        <div class="paper-venue"><em>Defended at the national entrance examinations</em>, 2024</div>
+        <div class="paper-links"><a href="https://github.com/Pvi05/HexPlayer">GitHub</a>, <a href="https://pvi05.github.io/Portfolio/data/report_tipe.pdf">Report</a> (French)</div>
+        <p class="paper-desc">Hex is a game often compared to Go in terms of computational difficulty, with a ~10<sup>46</sup> state space, and is proven PSPACE-complete. The research goal was to build a fully functional Hex player in OCaml, and reproduce results from the literature. To develop this player, I took inspiration from the first performant computer Hex player, Hexy, developed in 1998 by Vadim V. Anshelevich. His approach, unlike subsequent computer players, doesn&rsquo;t solely rely on highly optimized Alpha-Beta or Monte-Carlo searches but rather on intrinsic game properties to gain information about future plays. Alongside classic tree-search algorithms (Alpha-Beta), I implemented a custom iterative search deriving future board states from game properties alone. Used as a heuristic in the tree search algorithm, it acts as a substitute for raw search depth. This method gives the computer player strong insights, allowing it to make relevant plays and correctly identify critical regions of the board. This information, however, comes at a significant time cost, so multiple optimizations were implemented to make the player usable, including a dynamic update of H-SEARCH, move ordering and situational pruning, and the implementation of iterative deepening depth-first search for Alpha-Beta to enforce time limits. This project was presented to the jury of the national entrance examinations, where it received excellent grades (18.5/20, national avg|std 13.3|3.11).</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Miscellanous</h2>
+      </section>
+
+      <!-- <section class="papers">
+      <article class="paper no-media">
+      <div class="paper-info">
+        <span class="papertitle">Cleaning and classification of hand-written job titles</span>
+        <div class="paper-authors"> NLP student project</div>
+        <p class="paper-desc">SypherAI is a French start-up selling a SaaS CRM management tool, with job titles as one of the most critical information for the ML algorithm. Our goal was to provide a pipeline capable of cleaning and classifying hand-written job titles previously extracted from LinkedIn. We selected DeBERTa-Zero-shot for its precision and its ability to handle rare or unique titles. After training some basic models (FastText, BERT) to obtain a performance baseline, I personally chose performance criteria to design a benchmark that helped us select a model. After our work, for a 1,000+ client list, only a handful of low-confidence job titles would typically require correction.</p>
+        </div>
+      </article> -->
+
+      <article class="paper no-media">
+      <div class="paper-info">
+        <span class="papertitle">A functional minimal RISC CPU in VHDL</span>
+        <div class="paper-authors"> Computer engineering student project</div>
+        <div class="paper-links"><a href="https://github.com/Pvi05/RISC_CPU">GitHub</a></div>
+        <p class="paper-desc">Using VHDL and Intel&rsquo;s Quartus Suite, I built a functional RISC architecture, describing and linking main components (Decoder, ALU, Register, Fetch, ROM, RAM, ...). Alongside hardware description, I designed an ISA and Assembler to use this CPU. The final architecture implements all the essentials of a Von Neumann-like computer architecture, namely basic arithmetic and bit-wise operations, conditional jumps, RAM interaction, stack interactions, and function handling. The project was tested using ModelSim and testbenches and the code was synthesised for a MAX10 Altera FPGA.</p>
+        </div>
+      </article>
+
+      <article class="paper no-media">
+      <div class="paper-info">
+        <span class="papertitle">Scraping bot for CentraleSupélec student housing</span>
+        <div class="paper-authors"> Personal project</div>
+        <div class="paper-links"><a href="https://github.com/Pvi05/Cesal_bot">GitHub</a></div>
+        <p class="paper-desc">CentraleSup&eacute;lec experiences a student housing shortage, and finding accommodation on campus can be challenging, especially for second-year students. To help with this problem, I built a bot notifying the user when free rooms become available. Using Selenium to scrape the student housing website (C&eacute;sal), and cookie management to handle captchas, it sends a private Discord message to warn of available rooms. This bot was used by multiple classmates and students (including myself) to help them find the accommodation they needed.</p>
+        </div>
+      </article>
+
+      <article class="paper no-media">
+      <div class="paper-info">
+        <span class="papertitle">Non-zenoness proving algorithm for UPPAAL</span>
+        <div class="paper-authors"> Personal project</div>
+        <div class="paper-links"><a href="https://github.com/Pvi05/Non-zenoness-checker">GitHub</a></div>
+        <p class="paper-desc">
+        The software UPPAAL, the mainstream tool for timed automata model checking in the context of software verification, doesn't include a feature for non-zenoness verification. Non-zenoness is a crucial property to ensure realistic behavior of the automata modelling a software. An automaton is Zeno when there is the possibility of infinitely many actions in finite time, i.e. the automaton can loop infinitely fast between different states. <br>
+        To bridge this gap I proposed here an algorithm that uses a sufficient condition for single-automaton systems which I extented to multiple-automaton synchronization by checking pairs of loops related by a single synchronization. It does only check for sufficient condition of non-zenoness, but also highlights loops at risk of being Zeno and affirms the non-zenoness of a system if no such risky loops are found.</p>
+        </div>
+      </article>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Original code from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a> website.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      document.querySelectorAll('.paper').forEach(function(card) {
+        var thumb = card.querySelector('.one');
+        if (!thumb) return;
+        var video = thumb.querySelector('.two video');
+        if (video && window.matchMedia('(hover: hover)').matches) {
+          card.addEventListener('mouseenter', function() { video.play().catch(function() {}); });
+          card.addEventListener('mouseleave', function() { video.pause(); });
+        }
+        var moved = false;
+        thumb.addEventListener('touchstart', function() { moved = false; }, {passive: true});
+        thumb.addEventListener('touchmove', function() { moved = true; }, {passive: true});
+        thumb.addEventListener('touchend', function() {
+          if (moved) return;
+          var active = !card.classList.contains('hover-active');
+          document.querySelectorAll('.paper.hover-active').forEach(function(other) {
+            other.classList.remove('hover-active');
+            var ov = other.querySelector('.two video');
+            if (ov) ov.pause();
+          });
+          if (active) {
+            card.classList.add('hover-active');
+            if (video) video.play().catch(function() {});
+          }
+        }, {passive: true});
+      });
+    </script>
+  </body>
+</html>
