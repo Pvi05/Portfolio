@@ -1,1 +1,1 @@
-This is the source code to Jon Barron's public academic website: https://jonbarron.info/. Feel free to clone this code for your own personal use.
+Visualize this repo correctly and learn more about my projects at [pvi05.github.io/Portfolio](https://pvi05.github.io/Portfolio/)
